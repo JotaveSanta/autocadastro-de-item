@@ -20,7 +20,7 @@ import pandas
 
 tabela = pandas.read_csv('produtos.csv')
 
-
+pyautogui.PAUSE = 0.3
 print(tabela)
 for linha in tabela.index:
     pyautogui.click(x=759, y=334)
